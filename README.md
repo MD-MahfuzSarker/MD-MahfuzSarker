@@ -5,7 +5,7 @@
 - 🌱 Currently studying Bachelor of Science in Computer Science & Engineering at [Southeast University](https://seu.edu.bd/)
 - 🔭 Working on :man_shrugging: 
 
-## 🐍 GitHub Contributions Snake
+## 🐍 Contributions
 
  <div align="center">
   
